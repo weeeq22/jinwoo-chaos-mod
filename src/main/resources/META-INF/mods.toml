@@ -1,0 +1,16 @@
+modLoader="javafml"
+loaderVersion="[52,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="jinwoo_chaos"
+version="${mod_version}"
+displayName="Jinwoo Chaos Mod"
+description='''Chaos ninja mob inspired by Sung Jin-Woo.'''
+
+[[dependencies.jinwoo_chaos]]
+modId="forge"
+mandatory=true
+versionRange="[52.1.22,)"
+ordering="NONE"
+side="BOTH"
